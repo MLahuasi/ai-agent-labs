@@ -3,12 +3,12 @@
 Una conversación combina el turno actual con parte del historial para aportar continuidad. La aplicación decide qué mensajes conservar, cómo construir el contexto y cuándo confirmar un turno.
 
 ```mermaid
-flowchart LR
-    U[Entrada] --> V[Validar]
-    V --> C[Contexto e historial]
-    C --> L[LLM]
-    L --> R[Respuesta]
-    R --> H[Confirmar turno]
+flowchart TD
+    U["Entrada<br/>del usuario"] --> V["Validar<br/>la entrada"]
+    V --> C["Preparar contexto<br/>e historial"]
+    C --> L["Enviar al<br/>LLM"]
+    L --> R["Recibir<br/>respuesta"]
+    R --> H["Confirmar<br/>el turno"]
 ```
 
 El historial no equivale a memoria ilimitada: consume contexto y puede requerir límites, resumen o persistencia. Conviene definir qué se guarda y evitar incluir datos sensibles innecesarios. Los comandos de interfaz también pueden resolverse localmente, sin enviarlos al modelo.

@@ -3,10 +3,10 @@
 El análisis de archivos consiste en seleccionar contenido, incorporarlo a una solicitud y pedir al modelo una tarea concreta. El LLM procesa el texto que recibe; no obtiene acceso al sistema de archivos por sí mismo.
 
 ```mermaid
-flowchart LR
-    A[Seleccionar contenido] --> B[Validar y preparar contexto]
-    B --> C[Enviar solicitud al LLM]
-    C --> D[Revisar la respuesta]
+flowchart TD
+    A["Seleccionar<br/>contenido"] --> B["Validar y preparar<br/>el contexto"]
+    B --> C["Enviar la solicitud<br/>al LLM"]
+    C --> D["Revisar<br/>la respuesta"]
 ```
 
 La validación, los límites de tamaño, la privacidad y el formato dependen de la aplicación. Un prompt no sustituye los permisos del sistema ni convierte una respuesta del modelo en una revisión verificada.
