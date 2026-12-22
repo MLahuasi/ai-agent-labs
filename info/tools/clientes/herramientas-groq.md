@@ -503,4 +503,4 @@ Resumen: 3 turnos, 12843 tokens de entrada, 701 tokens de salida.
 
 ---
 
-[TOOLS](../tools.md) | [REGRESAR - GEMINI](./gemini-tools.md) | [SIGUIENTE - OLLAMA](./ollama-tools.md)
+[TOOLS](../herramientas-en-clientes-llm.md) | [GEMINI](./herramientas-gemini.md) | [SIGUIENTE: Ollama](./herramientas-ollama.md)

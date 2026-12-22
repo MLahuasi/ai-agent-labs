@@ -4,7 +4,7 @@ Qué es un agente de IA, cuáles son sus componentes principales y cómo se rela
 
 También se introducen patrones agénticos como encadenamiento, enrutamiento, paralelización, orquestación y evaluación de resultados.
 
-## 🔀 [Abstracción y Orquestación de LLMs](./llm-orchestration/README.md)
+## 🔀 [Abstracción y orquestación de LLMs](../orquestacion/README.md)
 
 Cómo integrar, comparar y seleccionar distintos modelos de lenguaje dentro de una aplicación.
 

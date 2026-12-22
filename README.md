@@ -8,7 +8,7 @@ El aprendizaje se complementa con prácticas de **AI-Assisted Software Engineeri
 
 ## 🚀 Primeros Pasos
 
-### 📦 [Instalación del Proyecto](./info/install/README.md)
+### 📦 [Preparación](./info/preparacion/README.md)
 
 Guía para crear el entorno local, instalar dependencias y ejecutar el proyecto por primera vez.
 

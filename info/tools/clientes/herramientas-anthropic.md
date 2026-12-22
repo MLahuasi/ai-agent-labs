@@ -493,4 +493,4 @@ Resumen: 3 turnos, 18466 tokens de entrada, 1037 tokens de salida.
 
 ---
 
-[TOOLS](../tools.md) | [SIGUIENTE - GEMINI](./gemini-tools.md)
+[TOOLS](../herramientas-en-clientes-llm.md) | [SIGUIENTE: Gemini](./herramientas-gemini.md)

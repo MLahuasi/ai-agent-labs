@@ -248,9 +248,13 @@ Para comparaciones más rigurosas pueden utilizarse múltiples preguntas, difere
 
 ---
 
-# [🧪 Laboratorio](../../../../ai-developer/src/labs/orchestrate-llms/use-cases/compare.use-case.ts)
+# 🧪 Ejemplo de implementación
 
-El laboratorio ejecuta la misma pregunta utilizando cinco modelos de diferentes proveedores.
+Consulta el caso actual de [comparación de modelos](https://github.com/MLahuasi/custom-llm-agent/blob/main/src/application/use-cases/orchestrate-llms/examples/comparison.md), dentro de [Orchestrate LLMs](https://github.com/MLahuasi/custom-llm-agent/tree/main/src/application/use-cases/orchestrate-llms). El ejemplo configura un generador de preguntas, entre dos y cinco competidores y un juez; se ejecutan secuencialmente y el juez solo se invoca si hay al menos dos respuestas válidas.
+
+La ejecución y la lista de cinco modelos que aparecen a continuación pertenecen a una versión anterior. No representan la configuración ni garantizan los participantes de la implementación actual.
+
+En esa versión anterior, el laboratorio ejecutaba la misma pregunta con cinco modelos de distintos proveedores.
 
 Posteriormente, otro LLM analiza las respuestas y genera un ranking.
 

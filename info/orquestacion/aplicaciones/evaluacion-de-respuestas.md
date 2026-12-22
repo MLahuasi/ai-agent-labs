@@ -302,7 +302,11 @@ La evaluación automática puede utilizarse en diferentes escenarios.
 
 ---
 
-# [🧪 Laboratorio](../../../../ai-developer/src/labs/orchestrate-llms/use-cases/evaluator.use-case.ts)
+# 🧪 Ejemplo de implementación
+
+Consulta el caso actual de [evaluación automática](https://github.com/MLahuasi/custom-llm-agent/blob/main/src/application/use-cases/orchestrate-llms/examples/evaluation.md), dentro de [Orchestrate LLMs](https://github.com/MLahuasi/custom-llm-agent/tree/main/src/application/use-cases/orchestrate-llms). Mantiene un escenario fijo de Bilbo Bolsón, procesa cada pregunta sin historial y permite como máximo una corrección, que no vuelve a evaluarse.
+
+La ejecución que sigue pertenece a una versión anterior del laboratorio. Sus textos y resultados no deben interpretarse como una salida garantizada ni como el flujo exacto del caso actual.
 
 El laboratorio implementa un **LLM Evaluator Pattern** mediante un agente que representa a **Bilbo Bolsón**.
 

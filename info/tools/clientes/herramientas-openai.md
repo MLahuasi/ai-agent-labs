@@ -500,4 +500,4 @@ Si necesitas más detalles sobre algún archivo en específico, házmelo saber.
 
 ---
 
-[TOOLS](../tools.md) | [REGRESAR - OLLAMA](./ollama-tools.md)
+[TOOLS](../herramientas-en-clientes-llm.md) | [OLLAMA](./herramientas-ollama.md)

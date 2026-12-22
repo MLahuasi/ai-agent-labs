@@ -522,4 +522,4 @@ Resumen: 3 turnos, 11123 tokens de entrada, 655 tokens de salida.
 
 ---
 
-[TOOLS](../tools.md) | [REGRESAR - ANTHROPIC](./anthropic-tools.md) | [SIGUIENTE - GROQ](./groq-tools.md)
+[TOOLS](../herramientas-en-clientes-llm.md) | [ANTHROPIC](./herramientas-anthropic.md) | [SIGUIENTE: Groq](./herramientas-groq.md)

@@ -138,7 +138,9 @@ Esto permite conseguir respuestas más alineadas con los requisitos de la aplica
 
 ---
 
-# [🧪 Laboratorio](../../ai-developer/src/labs/02-system-prompt.ts)
+# 🧪 Ejemplo de implementación
+
+El ejemplo actual de [System Prompt en `custom-llm-agent`](https://github.com/MLahuasi/custom-llm-agent/blob/main/src/application/use-cases/system-prompt/README.md) valida un prompt fijo de revisión de código con Guardrails y envía una única solicitud con `CODE_REVIEWER_PROMPT`. La CLI presenta el código y la respuesta, pero no imprime el prompt de sistema. Las demostraciones siguientes son una explicación conceptual; no describen dos modos ofrecidos por el caso actual.
 
 Se utiliza el mismo código en las dos ejecuciones.
 

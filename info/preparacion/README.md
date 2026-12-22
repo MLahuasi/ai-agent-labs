@@ -183,11 +183,4 @@ MAX_TOKENS= 1024
 
 ---
 
-### RELACIONADOS
-
-[INSTALAR AMBIENTE PYTHON](./install-python-windows.md)
-**NOTA**: No se usa en este proyecto
-
----
-
 [REGRESAR](../../README.md)

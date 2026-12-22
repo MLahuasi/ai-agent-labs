@@ -486,7 +486,7 @@ El laboratorio utiliza el modo `stream`.
 
 # 📦 Resultado
 
-El método `reviewFile()` retorna un objeto `CodeReviewResult`.
+El objeto `CodeReviewResult` descrito a continuación corresponde al diseño del laboratorio anterior. El caso actual de GitHub devuelve estados tipados (`completed`, `rejected` o `cancelled`) y no expone este objeto.
 
 | Propiedad            | Descripción                          |
 | -------------------- | ------------------------------------ |
@@ -513,9 +513,15 @@ El resultado mantiene separados:
 
 ---
 
-# [🧪 Laboratorio](../../ai-developer/src/labs/04-read-file-streamin-response.ts)
+# 🧪 Ejemplo de implementación
 
-El laboratorio analiza un archivo C# preparado con problemas intencionales:
+El ejemplo actual de GitHub está documentado en [Read File and call LLM](https://github.com/MLahuasi/custom-llm-agent/blob/main/src/application/use-cases/read-file/README.md). Lee un archivo fijo (`data/code-review/rest-api.service.cs`), valida el prompt completo con Guardrails y realiza una única llamada en streaming. No recibe rutas del usuario, no ofrece tools ni historial y rechaza el exceso de longitud sin truncar el contenido.
+
+El flujo general explicado en esta página —incluida la validación de rutas, extensiones y posibles estrategias de truncamiento— es conceptual; no describe ese caso de uso concreto.
+
+La captura siguiente pertenece a una versión anterior del laboratorio y no debe tomarse como salida ni contrato del ejemplo actual:
+
+La versión anterior del laboratorio analizaba un archivo C# preparado con problemas intencionales:
 
 ```text
 ./src/labs/assets/rest-api.service.cs
@@ -599,7 +605,7 @@ Un buen punto de partida para aprender, ¡ahora a refactorizar para mejorar la c
 ---
 
 Archivo revisado: rest-api.service.cs
-Ruta: C:\Fuentes\IA-Agents\ai-agent-labs\ai-developer\src\labs\assets\rest-api.service.cs
+Ruta: ruta local del laboratorio anterior (no corresponde al caso actual de GitHub)
 Líneas: 354
 Caracteres: 9699
 Caracteres revisados: 9699

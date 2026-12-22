@@ -418,7 +418,7 @@ El modelo evaluador puede considerar criterios como:
 - 💡 utilidad;
 - 🧭 plan de acción.
 
-Este patrón se aplica, por ejemplo, en la [comparación de modelos](./applications/model-comparison.md), donde un LLM puede actuar como juez de las respuestas generadas por otros modelos.
+Este patrón se aplica, por ejemplo, en la [comparación de modelos](./aplicaciones/comparacion-de-modelos.md), donde un LLM puede actuar como juez de las respuestas generadas por otros modelos.
 
 ---
 
@@ -430,14 +430,9 @@ Para mantener separada la explicación general de la orquestación de sus casos 
 
 | Aplicación                                                                 | Objetivo                                                                                                     |
 | -------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
-| 🤖 [Selección dinámica de modelos](./applications/model-selection.md)      | Seleccionar automáticamente el modelo más apropiado según la solicitud.                                      |
-| 💻 [Procesamiento especializado](./applications/specialized-processing.md) | Asignar tareas o responsabilidades específicas a diferentes modelos.                                         |
-| 🧪 [Comparación de modelos](./applications/model-comparison.md)            | Ejecutar la misma entrada en varios LLMs y comparar sus resultados.                                          |
-| ⚖️ [Evaluación automática](./applications/evaluator.md)                    | Utilizar un LLM para validar la respuesta generada por otro y solicitar una corrección cuando sea necesario. |
-| 🔁 [Recuperación ante fallos](./applications/fallback.md)                  | Utilizar un modelo alternativo cuando el modelo principal falla o no está disponible.                        |
-| 💰 [Optimización de costos](./applications/cost-optimization.md)           | Seleccionar modelos considerando costo, capacidad y complejidad de la tarea.                                 |
-
-➡️ [Ver todas las aplicaciones](./applications/README.md)
+| 🤖 [Selección dinámica de modelos](./aplicaciones/seleccion-de-modelos.md)    | Enrutar una solicitud según la categoría predicha. |
+| 🧪 [Comparación de modelos](./aplicaciones/comparacion-de-modelos.md)         | Comparar respuestas secuenciales y solicitar un ranking a un juez. |
+| ⚖️ [Evaluación automática](./aplicaciones/evaluacion-de-respuestas.md)        | Evaluar una respuesta y, en el ejemplo, permitir una corrección. |
 
 ---
 

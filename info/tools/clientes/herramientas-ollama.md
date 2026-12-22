@@ -580,4 +580,4 @@ Resumen: 6 turnos, 16371 tokens de entrada, 370 tokens de salida.
 
 ---
 
-[TOOLS](../tools.md) | [REGRESAR - GROQ](./groq-tools.md) | [SIGUIENTE - OPENIA](./openai-tools.md)
+[TOOLS](../herramientas-en-clientes-llm.md) | [GROQ](./herramientas-groq.md) | [SIGUIENTE: OpenAI](./herramientas-openai.md)

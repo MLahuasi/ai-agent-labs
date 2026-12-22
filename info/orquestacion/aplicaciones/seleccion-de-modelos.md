@@ -478,9 +478,11 @@ La selección dinámica puede utilizarse en diferentes escenarios.
 
 ---
 
-# [🧪 Laboratorio](../../../../ai-developer/src/labs/orchestrate-llms/use-cases/select-model.use-case.ts)
+# 🧪 Ejemplo de implementación
 
-El laboratorio implementa una selección dinámica utilizando tres categorías:
+Consulta el caso actual de [selección dinámica de modelos](https://github.com/MLahuasi/custom-llm-agent/blob/main/src/application/use-cases/orchestrate-llms/examples/dynamic-selection.md), dentro de [Orchestrate LLMs](https://github.com/MLahuasi/custom-llm-agent/tree/main/src/application/use-cases/orchestrate-llms). Su router admite las categorías `general`, `code` y `reasoning`, y solo se invoca el respondedor de una categoría válida. La selección de modelos se configura en la ejecución; la tabla y las respuestas siguientes son de una versión anterior.
+
+La versión anterior del laboratorio utilizaba estas tres categorías:
 
 ```text
 general

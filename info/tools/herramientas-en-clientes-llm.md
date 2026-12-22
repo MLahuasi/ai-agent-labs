@@ -24,11 +24,11 @@ Cada cliente adapta el contrato común de herramientas al formato nativo de su p
 
 | Cliente   | Documentación                                                     |
 | --------- | ----------------------------------------------------------------- |
-| Anthropic | [Flujo de Tools en Anthropic](./tools_clients/anthropic-tools.md) |
-| Gemini    | [Flujo de Tools en Gemini](./tools_clients/gemini-tools.md)       |
-| Groq      | [Flujo de Tools en Groq](./tools_clients/groq-tools.md)           |
-| Ollama    | [Flujo de Tools en Ollama](./tools_clients/ollama-tools.md)       |
-| OpenAI    | [Flujo de Tools en OpenAI](./tools_clients/openai-tools.md)       |
+| Anthropic | [Flujo de tools en Anthropic](./clientes/herramientas-anthropic.md) |
+| Gemini    | [Flujo de tools en Gemini](./clientes/herramientas-gemini.md)       |
+| Groq      | [Flujo de tools en Groq](./clientes/herramientas-groq.md)           |
+| Ollama    | [Flujo de tools en Ollama](./clientes/herramientas-ollama.md)       |
+| OpenAI    | [Flujo de tools en OpenAI](./clientes/herramientas-openai.md)       |
 
 Los documentos individuales describen:
 

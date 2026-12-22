@@ -296,7 +296,11 @@ Cada capa reduce un tipo diferente de riesgo y evita depender de un único mecan
 
 ---
 
-# [🧪 Laboratorio](../../../ai-developer/src/labs/guardrails/guardrail.menu.ts)
+# 🧪 Ejemplo de implementación
+
+El caso [Security - Guardrails de `custom-llm-agent`](https://github.com/MLahuasi/custom-llm-agent/blob/main/src/application/use-cases/security/README.md) demuestra sanitización, detección heurística de patrones de prompt injection y rate limit local. El flujo de demostración no llama a un LLM. Estos controles ilustran una implementación concreta: no garantizan detectar todas las entradas maliciosas ni constituyen una política de seguridad completa.
+
+La transcripción que sigue corresponde a una versión anterior del laboratorio. Sus cifras, límites y salidas no describen el comportamiento actual del ejemplo de GitHub.
 
 ```txt
 ╔═════════════════════════════════════╗
@@ -474,7 +478,7 @@ Sanitizado: "Preguntanormal"
 
 ## 🔎 Análisis del laboratorio
 
-El laboratorio valida correctamente las tres protecciones implementadas:
+La ejecución histórica ilustra tres controles de esa versión anterior:
 
 - 🧹 **Sanitización:** elimina `null bytes`, limita el tamaño del input y normaliza saltos de línea.
 - 🧠 **Prompt Injection:** detecta intentos explícitos de manipular las instrucciones del agente tanto en inglés como en español.
@@ -485,7 +489,7 @@ También se prueban entradas legítimas para comprobar que no sean bloqueadas in
 
 ### ✅ Conclusión
 
-El laboratorio demuestra que los guardrails funcionan como una **primera capa de protección antes del LLM**.
+La ejecución histórica muestra controles previos al LLM. En el ejemplo actual, la opción de demostración de Guardrails tampoco invoca un modelo; otros casos de uso aplican el servicio antes de sus llamadas.
 
 Cada mecanismo tiene una responsabilidad diferente y, al combinarse, permiten reducir riesgos como inputs malformados, Prompt Injection y abuso de solicitudes.
 
