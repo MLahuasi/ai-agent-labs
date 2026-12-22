@@ -1,15 +1,21 @@
-# 🕸️ Patrones Agénticos
+# 🕸️ Patrones agénticos
 
-Qué es un agente de IA, cuáles son sus componentes principales y cómo se relacionan los modelos, las instrucciones, las herramientas, el estado y el ciclo de ejecución.
+Esta sección explica qué es un agente de IA, cuáles son sus componentes principales y cómo se relacionan los modelos, las instrucciones, las herramientas, el estado y el ciclo de ejecución.
 
-También se introducen patrones agénticos como encadenamiento, enrutamiento, paralelización, orquestación y evaluación de resultados.
+También presenta patrones agénticos como encadenamiento, enrutamiento, paralelización, orquestación y evaluación de resultados. El material es conceptual y no está asociado a una implementación o repositorio específico.
 
-## 🔀 [Abstracción y Orquestación de LLMs](./llm-orchestration/README.md)
+## 📚 Contenido
 
-Cómo integrar, comparar y seleccionar distintos modelos de lenguaje dentro de una aplicación.
+- [Sistemas agénticos](./arquitectura-agentica.md): definición, flujos de trabajo, patrones y consideraciones de seguridad.
+- [Patrones de diseño agéntico](./agentic-patterns.md): conceptos de patrón, ReAct, uso de herramientas y supervisión humana.
+- [Recursos para agentes de IA](./ia-agentes-recursos.md): formas de aportar contexto y un ejemplo conceptual de evaluación.
+- [Marcos de IA agéntica](./frameworks-IA-agentica.md): categorías educativas, protocolos, frameworks y distinción entre recursos y herramientas.
 
-Se estudian conceptos como proveedores, modelos, abstracciones comunes, selección dinámica y criterios para elegir el LLM más adecuado según el caso de uso.
+## 🔀 Orquestación
 
----
+La [orquestación de LLMs](../orquestacion/README.md) se explica en su propia sección: coordinación de llamadas, comparación, evaluación y selección dinámica.
 
-[REGRESAR](../../README.md)
+## 🧭 Navegación
+
+- [← Recorrido de documentación](../README.md)
+- [README principal](../../README.md)

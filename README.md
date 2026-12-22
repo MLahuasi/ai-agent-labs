@@ -2,37 +2,34 @@
 
 # 📚 Ingeniería de Agentes de IA
 
-Repositorio de aprendizaje y experimentación práctica enfocado en fundamentos de IA generativa, integración de LLMs, RAG, herramientas, flujos agénticos y arquitecturas para agentes de IA.
+Repositorio de documentación y orientación sobre agentes personalizados con LLMs. Aquí se explican conceptos y se enlaza a ejemplos implementados en repositorios de código; este repositorio no es el proyecto ejecutable.
 
-El aprendizaje se complementa con prácticas de **AI-Assisted Software Engineering**, aplicando agentes de programación dentro de flujos de desarrollo estructurados, con planificación, especificaciones, validación humana, Git/GitHub y herramientas externas mediante MCP.
+El repositorio de ejemplos asociado es [`custom-llm-agent`](https://github.com/MLahuasi/custom-llm-agent). Sus guías documentan implementaciones concretas de llamadas a LLM, conversaciones, tools, RAG, Guardrails y orquestación. Cada ejemplo ilustra decisiones particulares y no constituye por sí solo una solución global.
 
 ## 🚀 Primeros Pasos
 
-### 📦 [Instalación del Proyecto](./info/install/README.md)
+### 📦 [Preparación](./info/preparacion/README.md)
 
-Guía para crear el entorno local, instalar dependencias y ejecutar el proyecto por primera vez.
+Consulta allí cómo continuar en el repositorio de ejemplos. Las instrucciones de instalación y ejecución pertenecen a [`custom-llm-agent`](https://github.com/MLahuasi/custom-llm-agent#readme).
 
 ---
 
-## 🧠 [Fundamentos](./info/fundamentos/README.md)
+## 🧭 [Recorrido de documentación](./info/README.md)
 
-Conceptos y laboratorios prácticos relacionados con:
+Accede al recorrido temático, que organiza conceptos y enlaza sus ejemplos:
 
-- Integración con diferentes proveedores de LLM.
-- System prompts.
-- Conversaciones e historial.
-- Streaming de respuestas.
-- Tool calling.
-- Flujos de ejecución agénticos.
-- RAG.
-- Embeddings y búsqueda vectorial.
-- Guardrails.
-- Selección, comparación y evaluación de modelos.
-- Patrones y fundamentos de orquestación de LLMs.
+- [Fundamentos](./info/fundamentos/README.md): llamadas simples, prompts, streaming, archivos y conversaciones.
+- [Tools](./info/tools/README.md): herramientas que un LLM puede solicitar y ejemplos de integración.
+- [RAG](./info/rag/README.md): recuperación, embeddings, chunking y enlace al ejemplo.
+- [Guardrails](./info/guardrails/README.md): controles ilustrados y sus límites.
+- [Orquestación](./info/orquestacion/README.md): comparación, evaluación y selección de modelos.
+- [Dev Assistant](./info/ejemplos/README.md): caso integrador documentado en GitHub.
 
 ---
 
 # 🕸️ [Patrones Agénticos](./info/patrones-agenticos/README.md)
+
+Material conceptual complementario; no describe funcionalidades implementadas en `custom-llm-agent` salvo que se indique expresamente.
 
 ---
 
@@ -57,7 +54,6 @@ Los temas incluyen:
 Repositorio relacionado:
 
 - [opencode-info](https://github.com/MLahuasi/opencode-info) — Notas, conceptos y laboratorios prácticos sobre OpenCode y desarrollo de software asistido por IA.
-
 <!--
 
 ---

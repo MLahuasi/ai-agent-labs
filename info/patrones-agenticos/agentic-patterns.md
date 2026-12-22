@@ -1,44 +1,49 @@
-# PATRONES DE DISEÑO AGÉNTICO
+# 🧩 Patrones de diseño agéntico
 
-## Patrón
+## 🔎 Patrón
 
-Es una regularidad reconocible
+Un patrón es una regularidad reconocible en la forma de resolver problemas.
 
 ![](./assets/09-agentic-patterns-pattern.png)
 
-## Patrón de Diseño
+## 🧩 Patrón de diseño
 
-Es una solución reutilizable a un problema que se repite en un contexto determinado.
+Un patrón de diseño describe una solución reutilizable para un problema recurrente dentro de un contexto determinado.
 
-## Patrón de Diseño Agéntico
+## 🤖 Patrón de diseño agéntico
 
-Es una solución reutilizable a un problema al que un agente de IA se enfrenta.
+Un patrón de diseño agéntico describe una forma reutilizable de organizar la interacción de un sistema con LLMs, herramientas y el entorno para abordar una clase de tareas. No garantiza por sí solo que el resultado sea correcto.
 
-> - **Ejemplo**:
+### 💬 Ejemplo
 
-```bash
-Prompt: Dame mis 5 mejores productos y Cuánto sería un 20% de descuento?
+```text
+Prompt: Dame mis cinco mejores productos y calcula cuánto sería un descuento del 20 %.
 ```
 
-Sin un contexto la IA no puede responder este problema, para esto existen un patrones que ayudan a resolver problemas, por ejemplo:
+Para responder sobre los productos de una persona, el modelo necesita que la aplicación le proporcione datos pertinentes o una capacidad para consultarlos. Los patrones ayudan a organizar esas capacidades; por ejemplo:
 
-> - **`Tool Use Pattern`** que permite a la `IA` herramientas cuando tenga un problema en particular y las pueda utilizar.
+- **`Tool Use Pattern`**: permite que el modelo solicite herramientas que la aplicación haya puesto a su disposición. La aplicación valida la llamada y decide si ejecutarla.
 
-> - **`ReAct`** que es razonamiento en un bucle o ciclo: `Piensa`, `Actúa`, `Observa` el resultado, `Vuelve a pensar`.
+- **`ReAct`**: organiza un ciclo en el que el sistema razona sobre el siguiente paso, actúa, observa el resultado y vuelve a evaluar qué hacer.
 
 ![](./assets/10-agentic-patterns-pattern-ReAct.png)
 
-> - **`Circuit Breaker`**: Se puede usar junto a `ReAct`, evita que el ciclo sea infinito en algunos casos
+- **`Circuit Breaker`**: puede complementar un ciclo como ReAct al interrumpir operaciones repetidamente fallidas o degradadas. No sustituye los límites de iteraciones ni garantiza por sí solo que el ciclo termine.
 
-> - **`Human en the loop`**: Puntos de aprobación explícitos antes de acciones irreversibles.
+- **`Human-in-the-loop`**: incorpora puntos de revisión o aprobación humana, por ejemplo antes de acciones de alto impacto o difíciles de revertir.
 
-Hay muchos `Patrones Agénticos`, se pueden crear y descubrir más.
+Hay numerosos patrones agénticos y pueden formularse otros para necesidades concretas. Conviene evaluar si un patrón aporta valor para la tarea y sus restricciones.
 
-### Ciclo
+## 🔁 Ciclo de aprendizaje
 
-1. Pedirle a la IA que haga algo
-2. Observar resultados (normalmente fallará)
-3. Aplicar un patrón agéntico
-4. Observar resultados considerablemente mejores o exitosos.
+1. Plantear una tarea a un sistema con IA.
+2. Observar y evaluar el resultado; puede ser correcto o requerir mejoras.
+3. Identificar qué estructura de coordinación, contexto o capacidad hace falta.
+4. Aplicar o adaptar un patrón y volver a evaluar el resultado.
 
-**IMPORTANTE**: No es buena idea aprender `Herramientas`. Las `Herramientas` y `modelos` cambian, los patrones no.
+> **Importante:** aprender patrones ayuda a razonar sobre distintos sistemas, pero no vuelve innecesario aprender herramientas o modelos. Las tecnologías cambian; también evolucionan los patrones y su aplicación depende del contexto.
+
+## 🧭 Navegación
+
+- [← Patrones agénticos](./README.md)
+- [Sistemas agénticos](./arquitectura-agentica.md)

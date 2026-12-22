@@ -1,41 +1,42 @@
-# FRAMEWORKS DE IA AGÉNTICA
+# 🧰 Frameworks de IA agéntica
 
-> **Nota:** La siguiente clasificación se basa en una progresión de aprendizaje y nivel de complejidad para fines educativos. No representa una clasificación oficial de los frameworks mencionados.
+> **Nota:** La siguiente clasificación propone una progresión educativa orientativa. No es oficial, no mide de forma objetiva la complejidad y no constituye una recomendación de uso.
 
-## NIVELES
+## 🪜 Niveles orientativos
 
-### NIVEL 1
+### Nivel 1: integración directa y protocolos
 
-#### SIN FRAMEWORKS
+#### Sin frameworks de agentes
 
-Usando directamente APIs:
+Integrar directamente las APIs de los proveedores es una alternativa a usar un framework de agentes:
 
-1. **Clientes LLM Configurados**
+1. **Clientes LLM configurados**
 
 Algunos ejemplos:
 
-| Proveedor | API / Registro                                           | Instalación y Configuración                                        | Cliente                                               |
-| --------- | -------------------------------------------------------- | ------------------------------------------------------------------ | ----------------------------------------------------- |
-| OpenAI    | [OpenAI Platform](https://platform.openai.com/home)      | [Instalación y Configuración](../labs/config/openia-api-config.md) | [Ver Cliente](../labs/config/openia/openai_client.py) |
-| Gemini    | [Google AI Studio](https://aistudio.google.com/api-keys) | [Instalación y Configuración](../labs/config/gemini-api-config.md) | [Ver Cliente](../labs/config/gemini/gemini_client.py) |
-| Groq      | [Groq Console](https://console.groq.com/keys)            | —                                                                  | [Ver Cliente](../labs/config/groq/groq_client.py)     |
-| Ollama    | [Descargar Ollama](https://ollama.com/download/windows)  | [Instalación y Configuración](../labs/config/ollama-api-config.md) | [Ver Cliente](../labs/config/ollama/ollama_client.py) |
+| Proveedor | API / Registro | Configuración |
+| --- | --- | --- |
+| Anthropic | [Anthropic API](https://platform.claude.com/docs/en/api/sdks/typescript) | [Cliente de Anthropic](https://github.com/MLahuasi/custom-llm-agent/blob/main/src/infrastructure/adapters/llm/anthropic/README.md) |
+| OpenAI | [OpenAI Platform](https://platform.openai.com/home) | [Cliente de OpenAI](https://github.com/MLahuasi/custom-llm-agent/blob/main/src/infrastructure/adapters/llm/openai/README.md) |
+| Gemini | [Google AI Studio](https://aistudio.google.com/api-keys) | [Cliente de Gemini](https://github.com/MLahuasi/custom-llm-agent/blob/main/src/infrastructure/adapters/llm/gemini/README.md) |
+| Groq | [Groq Console](https://console.groq.com/keys) | [Cliente de Groq](https://github.com/MLahuasi/custom-llm-agent/blob/main/src/infrastructure/adapters/llm/groq/README.md) |
+| Ollama | [Descargar Ollama](https://ollama.com/download/windows) | [Cliente de Ollama](https://github.com/MLahuasi/custom-llm-agent/blob/main/src/infrastructure/adapters/llm/ollama/README.md) |
 
 ---
 
-2. **Protocolos de Integración**
+2. **Protocolos de integración**
 
-##### MCP (Model Context Protocol)
+##### MCP (`Model Context Protocol`)
 
-Protocolo abierto que permite exponer herramientas, recursos y fuentes de datos a modelos de IA mediante una interfaz estándar.
+Protocolo abierto para conectar aplicaciones de IA con herramientas, recursos y fuentes de datos mediante una interfaz compartida. MCP es un protocolo, no un framework de agentes ni un modelo.
 
 ---
 
-### NIVEL 2
+### Nivel 2: frameworks de agentes
 
-#### FRAMEWORKS DE AGENTES
+#### Frameworks de agentes
 
-Frameworks orientados a la construcción de agentes y sistemas multiagente con una curva de aprendizaje relativamente baja. Son una buena opción para comenzar a trabajar con IA Agéntica.
+Los siguientes nombres son ejemplos de frameworks. La facilidad de aprendizaje depende de la experiencia, el caso de uso y los cambios de cada proyecto; la tabla no establece un orden de preferencia.
 
 | Framework         | Tipo                  | Enfoque                                           |
 | ----------------- | --------------------- | ------------------------------------------------- |
@@ -44,37 +45,36 @@ Frameworks orientados a la construcción de agentes y sistemas multiagente con u
 
 ---
 
-### NIVEL 3
+### Nivel 3: herramientas de orquestación y ecosistemas
 
-#### ECOSISTEMAS
+#### Ecosistemas
 
-Herramientas más avanzadas para construir sistemas agénticos complejos. Generalmente ofrecen mayor flexibilidad y capacidad de personalización, pero requieren una comprensión más profunda de flujos, estados y coordinación entre agentes.
+LangGraph y AutoGen son ejemplos de herramientas para diseñar y coordinar sistemas con LLMs. No forman una categoría universalmente más avanzada que las anteriores; su adecuación depende de los requisitos y del estado actual de cada proyecto.
 
 | Framework | Tipo                  | Enfoque                      |
 | --------- | --------------------- | ---------------------------- |
 | LangGraph | Framework de agentes  | Flujos y grafos de estados   |
 | AutoGen   | Framework multiagente | Conversaciones entre agentes |
 
+> **Estado de AutoGen:** el proyecto está archivado y ya no recibe mantenimiento activo. Se conserva aquí como referencia conceptual e histórica, no como recomendación para proyectos nuevos.
+
 ---
 
-## RECURSOS VS. HERRAMIENTAS
+## 📚 Recursos y herramientas
 
-### [RECURSOS](./ia-agentes-recursos.md)
+### [Recursos](./ia-agentes-recursos.md)
 
-Podemos proporcionar a un LLM recursos para `mejorar su experiencia`, proporcionando mas contexto.
-Esto imploca simplemente `insertar datos` relevantes a la pregunta en el prompt.
-Existen técnicas como `RAG` (`Generación Aumentada por Recuperación`) para volverse muy hábil en seleccionar `contenido relevante`.
+Se pueden proporcionar recursos a un LLM para añadir contexto pertinente a una solicitud. En un caso sencillo, el programa incluye datos relevantes en el contexto; RAG permite recuperar contenido pertinente desde una colección de fuentes. El resultado depende de la calidad y pertinencia de lo recuperado.
 
-### HERRAMIENTAS
+### Herramientas
 
-Las `Herramientas` otorgan autonomía a los LLM.
-Otorgan a un LLM la capacidad de ejecutar acciones como consultar `bases de datos` o `enviar mensajes` a otros LLM.
+Las herramientas permiten que un LLM solicite operaciones que la aplicación haya registrado, como consultar una base de datos o enviar una solicitud a otro servicio. El modelo no ejecuta la operación directamente: la aplicación valida la llamada y decide si la realiza.
 
-En teoría se aplicaría así:
+Representación conceptual:
 
 ![](./assets/07-llm-tools.png)
 
-En la práctica:
+En una aplicación, el flujo requiere que el programa valide la solicitud y gestione la ejecución y la respuesta:
 
 ![](./assets/08-llm-tools-real-implementation.png)
 

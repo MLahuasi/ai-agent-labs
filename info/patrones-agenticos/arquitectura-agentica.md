@@ -1,42 +1,42 @@
-# Sistemas Agénticos
+# 🏗️ Sistemas agénticos
 
-## Que es un agente de IA?
+## 🤖 ¿Qué es un agente de IA?
 
-Los `agentes de IA` son programas donde los resultados de `LLM` controlan el flujo de trabajo.
+Un agente de IA es un sistema en el que la salida de uno o más LLM puede influir en los siguientes pasos del flujo de trabajo. La aplicación define el objetivo, el contexto y las acciones disponibles, y debe establecer límites para su ejecución.
 
-**NOTA**:
+### 📝 Nota: LLM
 
-- **LLM**: Un `LLM` (`Large Language Model`) o `Modelo de Lenguaje Grande` es un sistema de inteligencia artificial entrenado con enormes cantidades de texto para comprender y generar lenguaje natural. Ejemplos:
+- Un `LLM` (`Large Language Model`, modelo de lenguaje grande) es un modelo entrenado con grandes cantidades de datos para procesar y generar lenguaje. Algunos ejemplos de familias de modelos y organizaciones asociadas:
 
-| Modelo                 | Empresa / Organización                                             |
-| ---------------------- | ------------------------------------------------------------------ |
-| OpenAI GPT-5.5         | [OpenAI](https://openai.com?utm_source=chatgpt.com)                |
-| Anthropic Claude       | [Anthropic](https://www.anthropic.com?utm_source=chatgpt.com)      |
-| Google DeepMind Gemini | [Google Gemini](https://gemini.google.com?utm_source=chatgpt.com)  |
-| Meta Llama             | [Meta AI](https://ai.meta.com?utm_source=chatgpt.com)              |
-| Mistral AI Mistral     | [Mistral AI](https://mistral.ai?utm_source=chatgpt.com)            |
-| Google Gemma           | [Google Gemma](https://ai.google.dev/gemma?utm_source=chatgpt.com) |
-| Alibaba Cloud Qwen     | [Qwen](https://qwenlm.github.io?utm_source=chatgpt.com)            |
-
----
-
-## Características de un Agente de IA
-
-- Múltiples llamadas a `LLMs`.
-- `LLMs` con habilidad de usar herramientas (ejemplo: `n8n`).
-- Entorno en donde los `LLMs` interactuan (`orquestación`).
-- Un planificador que coordina actividades.
-- Autonomía
-
-`Anthropic` distingue dos tipos de `Sistemas Agénticos`:
-
-- `Flujos de trabajo` (`Workflows`): Son sistemas donde se orquestan los `LLMs` y las herramientas a través de rutas de código predefinidas.
-
-- `Agentes`: Son sistemas donde los `LLMs` dirigen dinámicamente sus propios procesos y el uso de herramientas, manteniendo el control sobre como lo logran las tareas.
+  | Familia o ejemplo | Organización |
+  | --- | --- |
+  | GPT | [OpenAI](https://openai.com) |
+  | Claude | [Anthropic](https://www.anthropic.com) |
+  | Gemini | [Google](https://gemini.google.com) |
+  | Llama | [Meta](https://ai.meta.com) |
+  | Mistral | [Mistral AI](https://mistral.ai) |
+  | Gemma | [Google](https://ai.google.dev/gemma) |
+  | Qwen | [Alibaba Cloud](https://qwenlm.github.io) |
 
 ---
 
-## Patrones de diseño de Flujos de Trabajo
+## ⚙️ Características posibles de un agente de IA
+
+- Puede realizar una o varias llamadas a LLMs.
+- Puede solicitar el uso de herramientas registradas por la aplicación; estas pueden integrarse con sistemas o plataformas de automatización como n8n.
+- Opera dentro de un entorno que coordina modelos, herramientas y estado.
+- Puede incluir un planificador que coordine actividades.
+- Puede tener distintos grados de autonomía, siempre sujetos a los límites de la aplicación.
+
+Una distinción habitual, presentada también por Anthropic, separa:
+
+- **Flujos de trabajo** (`workflows`): sistemas en los que el programa coordina los LLMs y las herramientas mediante rutas de código predefinidas.
+
+- **Agentes**: sistemas en los que el LLM participa dinámicamente en la elección de pasos o herramientas, dentro de las capacidades y restricciones definidas por la aplicación.
+
+---
+
+## 🔀 Patrones de diseño de flujos de trabajo
 
 ### 1. 🔗 Encadenamiento de Prompts (Prompt Chaining)
 
@@ -124,7 +124,7 @@ En este patrón existe un modelo responsable de analizar la tarea completa, divi
   - Asignar dinámicamente las subtareas.
   - Coordinar la ejecución de los trabajadores.
 
-A diferencia del patrón de Paralelización, el Orquestador no sigue reglas programadas previamente, sino que toma decisiones utilizando sus propias capacidades de razonamiento.
+A diferencia de una paralelización con subtareas fijadas de antemano, el orquestador puede decidir durante la ejecución cómo dividir y asignar el trabajo. La aplicación sigue siendo responsable de definir y limitar las opciones disponibles.
 
 - **Trabajadores**: Son LLMs encargados de resolver las subtareas asignadas. Cada trabajador:
   - Recibe una parte específica del problema.
@@ -184,7 +184,7 @@ Un modelo genera una solución y otro modelo la evalúa. Si la respuesta no cump
 
 ---
 
-# 🤖 Patrones de Agentes (Agent Design Patterns)
+## 🤖 Patrones de agentes (`Agent Design Patterns`)
 
 ### Objetivo
 
@@ -208,15 +208,15 @@ No existe un camino fijo de ejecución.
 
 ### Características
 
-1. **Abiertos y sin límites**: El flujo puede evolucionar durante la ejecución.
+1. **Adaptables**: El flujo puede evolucionar durante la ejecución, pero debe estar sujeto a límites explícitos.
 
 2. **Bucles de Feedback**: El agente utiliza la información recibida para decidir qué hacer a continuación.
 
-3. **Sin camino fijo**: Cada ejecución puede seguir un recorrido diferente.
+3. **Recorrido variable**: Cada ejecución puede seguir un camino distinto, dentro de las restricciones y límites configurados por la aplicación.
 
 ---
 
-### ⚠️ Riesgos del Uso de Frameworks de Agentes
+### ⚠️ Riesgos de los sistemas agénticos
 
 - **Camino impredecible**: No siempre es posible anticipar qué acciones ejecutará el agente.
 
@@ -224,7 +224,7 @@ No existe un camino fijo de ejecución.
 
 - **Costes impredecibles**: La cantidad de iteraciones, llamadas a modelos y consumo de tokens puede variar significativamente.
 
-- **Riesgos de Seguridad**: Se requieren controles adicionales ya que un agente puede:
+- **Riesgos de seguridad**: se requieren controles adicionales cuando un agente puede:
   - Acceder a herramientas externas.
   - Invocar APIs.
   - Consultar sistemas internos.
@@ -240,7 +240,7 @@ No existe un camino fijo de ejecución.
   - Qué modelos intervienen.
   - Cuánto cuesta cada ejecución.
 
-- **Guardarraíles (Guardrails)**: Mecanismos que garantizan que los agentes operen dentro de límites definidos. Su objetivo es mantener un comportamiento seguro, consistente y predecible. Ejemplos:
+- **Guardarraíles (`Guardrails`)**: mecanismos que ayudan a aplicar límites definidos. Reducen riesgos, pero no garantizan por sí solos un comportamiento seguro, consistente o predecible. Ejemplos:
   - Restricciones de herramientas.
   - Validación de entradas y salidas.
   - Límites de iteraciones.
@@ -249,4 +249,7 @@ No existe un camino fijo de ejecución.
 
 ---
 
-[REGRESAR](../README.md)
+## 🧭 Navegación
+
+- [← Patrones agénticos](./README.md)
+- [Orquestación](../orquestacion/README.md)
