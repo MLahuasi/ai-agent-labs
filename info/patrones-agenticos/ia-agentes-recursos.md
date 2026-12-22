@@ -1,22 +1,22 @@
-# 📚 Recursos y herramientas
+# 📚 Recursos para agentes de IA
 
-Un recurso aporta información al contexto de una solicitud; una herramienta representa una operación que la aplicación puede ejecutar cuando una llamada del modelo la solicita y supera las validaciones.
+Un recurso es información que se entrega al modelo para ampliar el contexto disponible. Por sí mismo no ejecuta acciones ni concede al modelo capacidad para actuar sobre el entorno.
 
-```mermaid
-flowchart LR
-    R[Recurso] --> C[Contexto de solicitud]
-    T[Tool registrada] --> V[Validar llamada]
-    V --> A[Acción de aplicación]
-    C --> L[LLM]
-    A --> L
-```
+## 🔗 Relación con los frameworks
 
-Un documento incluido en el prompt no ejecuta acciones. Una tool no debe tratarse como texto de referencia: requiere un contrato, validación, permisos y límites. RAG es una estrategia para recuperar recursos relevantes, no sinónimo de tool calling.
+En [Frameworks de IA agéntica](./frameworks-IA-agentica.md) se distingue entre:
 
-## 🧭 Ejemplos y conceptos
+- `Recursos`: contexto adicional para responder mejor.
+- `Herramientas`: capacidades para ejecutar acciones.
 
-- [RAG](../rag/README.md): recuperación de fragmentos como contexto.
-- [Tools](../tools/README.md): operaciones registradas para un caso de uso.
-- [Dev Assistant](../ejemplos/asistente-de-desarrollo.md): ejemplo que combina búsqueda documental y tools acotadas.
+En el ejemplo conceptual descrito en esta página, un flujo base aporta recursos y una variante añade una etapa de evaluación. En ambos casos, el modelo recibe información cargada previamente en el contexto; no consulta fuentes externas durante la conversación ni decide invocar funciones.
 
-[← Patrones agénticos](./README.md)
+## 🧪 Cómo se aplican los recursos en el ejemplo
+
+## 🔄 Flujo conceptual
+
+## 💡 Idea clave
+
+## 🔎 Referencias del ejemplo
+
+[REGRESAR](./frameworks-IA-agentica.md)

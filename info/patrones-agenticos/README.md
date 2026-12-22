@@ -1,15 +1,21 @@
 # 🕸️ Patrones agénticos
 
-Un patrón agéntico describe una estructura de coordinación reutilizable para resolver una clase de tareas. Es una guía de diseño, no una implementación completa ni una garantía de calidad.
+Esta sección explica qué es un agente de IA, cuáles son sus componentes principales y cómo se relacionan los modelos, las instrucciones, las herramientas, el estado y el ciclo de ejecución.
 
-- [Arquitectura agéntica](./arquitectura-agentica.md): distinguir flujos predefinidos de ciclos con decisiones del modelo.
-- [Patrones de diseño agéntico](./agentic-patterns.md): encadenamiento, routing, paralelización y ciclos de evaluación.
-- [Recursos y herramientas](./ia-agentes-recursos.md): separar contexto de operaciones ejecutables.
-- [Mapa de marcos y protocolos](./frameworks-IA-agentica.md): referencias complementarias, no clasificación oficial.
+También presenta patrones agénticos como encadenamiento, enrutamiento, paralelización, orquestación y evaluación de resultados. El material es conceptual y no está asociado a una implementación o repositorio específico.
 
-El [recorrido de orquestación](../orquestacion/README.md) enlaza sus ejemplos concretos. El resto de esta sección es material conceptual; no lo atribuyas como funcionalidad a `custom-llm-agent`.
+## 📚 Contenido
+
+- [Sistemas agénticos](./arquitectura-agentica.md): definición, flujos de trabajo, patrones y consideraciones de seguridad.
+- [Patrones de diseño agéntico](./agentic-patterns.md): conceptos de patrón, ReAct, uso de herramientas y supervisión humana.
+- [Recursos para agentes de IA](./ia-agentes-recursos.md): formas de aportar contexto y un ejemplo conceptual de evaluación.
+- [Marcos de IA agéntica](./frameworks-IA-agentica.md): categorías educativas, protocolos, frameworks y distinción entre recursos y herramientas.
+
+## 🔀 Orquestación
+
+La [orquestación de LLMs](../orquestacion/README.md) se explica en su propia sección: coordinación de llamadas, comparación, evaluación y selección dinámica.
 
 ## 🧭 Navegación
 
 - [← Recorrido de documentación](../README.md)
-- [Orquestación de LLMs](../orquestacion/README.md)
+- [README principal](../../README.md)
