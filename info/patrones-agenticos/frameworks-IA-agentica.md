@@ -1,81 +1,23 @@
-# FRAMEWORKS DE IA AGÉNTICA
+# 🗺️ Marcos y protocolos relacionados
 
-> **Nota:** La siguiente clasificación se basa en una progresión de aprendizaje y nivel de complejidad para fines educativos. No representa una clasificación oficial de los frameworks mencionados.
+Los marcos y protocolos son alternativas que conviene evaluar según el problema, la arquitectura existente y el ciclo de vida del proyecto. Esta lista es una puerta de entrada, no una clasificación de complejidad ni una recomendación entre tecnologías.
 
-## NIVELES
+## 🔎 Documentación oficial
 
-### NIVEL 1
+- [OpenAI Agents SDK](https://openai.github.io/openai-agents-python/)
+- [CrewAI](https://docs.crewai.com/)
+- [LangGraph](https://docs.langchain.com/oss/python/langgraph/overview)
+- [AutoGen](https://microsoft.github.io/autogen/stable/)
+- [Model Context Protocol (MCP)](https://modelcontextprotocol.io/docs)
 
-#### SIN FRAMEWORKS
+> ⚠️ La documentación oficial de AutoGen indica que el proyecto está archivado y ya no recibe mantenimiento activo. Para proyectos nuevos, Microsoft dirige a [Microsoft Agent Framework](https://github.com/microsoft/agent-framework); consulta la [guía oficial de migración](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/) si mantienes una integración existente.
 
-Usando directamente APIs:
+El repositorio [`custom-llm-agent`](https://github.com/MLahuasi/custom-llm-agent) contiene ejemplos de agentes personalizados y no presenta las tecnologías de esta lista como dependencias de sus casos de uso.
 
-1. **Clientes LLM Configurados**
+## 🧭 Conceptos relacionados
 
-Algunos ejemplos:
+- [Patrones agénticos](./agentic-patterns.md)
+- [Arquitectura agéntica](./arquitectura-agentica.md)
+- [Recursos y herramientas](./ia-agentes-recursos.md)
 
-| Proveedor | API / Registro                                           | Instalación y Configuración                                        | Cliente                                               |
-| --------- | -------------------------------------------------------- | ------------------------------------------------------------------ | ----------------------------------------------------- |
-| OpenAI    | [OpenAI Platform](https://platform.openai.com/home)      | [Instalación y Configuración](../labs/config/openia-api-config.md) | [Ver Cliente](../labs/config/openia/openai_client.py) |
-| Gemini    | [Google AI Studio](https://aistudio.google.com/api-keys) | [Instalación y Configuración](../labs/config/gemini-api-config.md) | [Ver Cliente](../labs/config/gemini/gemini_client.py) |
-| Groq      | [Groq Console](https://console.groq.com/keys)            | —                                                                  | [Ver Cliente](../labs/config/groq/groq_client.py)     |
-| Ollama    | [Descargar Ollama](https://ollama.com/download/windows)  | [Instalación y Configuración](../labs/config/ollama-api-config.md) | [Ver Cliente](../labs/config/ollama/ollama_client.py) |
-
----
-
-2. **Protocolos de Integración**
-
-##### MCP (Model Context Protocol)
-
-Protocolo abierto que permite exponer herramientas, recursos y fuentes de datos a modelos de IA mediante una interfaz estándar.
-
----
-
-### NIVEL 2
-
-#### FRAMEWORKS DE AGENTES
-
-Frameworks orientados a la construcción de agentes y sistemas multiagente con una curva de aprendizaje relativamente baja. Son una buena opción para comenzar a trabajar con IA Agéntica.
-
-| Framework         | Tipo                  | Enfoque                                           |
-| ----------------- | --------------------- | ------------------------------------------------- |
-| OpenAI Agents SDK | Framework de agentes  | Agentes con herramientas, handoffs y trazabilidad |
-| CrewAI            | Framework multiagente | Equipos de agentes con roles y colaboración       |
-
----
-
-### NIVEL 3
-
-#### ECOSISTEMAS
-
-Herramientas más avanzadas para construir sistemas agénticos complejos. Generalmente ofrecen mayor flexibilidad y capacidad de personalización, pero requieren una comprensión más profunda de flujos, estados y coordinación entre agentes.
-
-| Framework | Tipo                  | Enfoque                      |
-| --------- | --------------------- | ---------------------------- |
-| LangGraph | Framework de agentes  | Flujos y grafos de estados   |
-| AutoGen   | Framework multiagente | Conversaciones entre agentes |
-
----
-
-## RECURSOS VS. HERRAMIENTAS
-
-### [RECURSOS](./ia-agentes-recursos.md)
-
-Podemos proporcionar a un LLM recursos para `mejorar su experiencia`, proporcionando mas contexto.
-Esto imploca simplemente `insertar datos` relevantes a la pregunta en el prompt.
-Existen técnicas como `RAG` (`Generación Aumentada por Recuperación`) para volverse muy hábil en seleccionar `contenido relevante`.
-
-### HERRAMIENTAS
-
-Las `Herramientas` otorgan autonomía a los LLM.
-Otorgan a un LLM la capacidad de ejecutar acciones como consultar `bases de datos` o `enviar mensajes` a otros LLM.
-
-En teoría se aplicaría así:
-
-![](./assets/07-llm-tools.png)
-
-En la práctica:
-
-![](./assets/08-llm-tools-real-implementation.png)
-
-[REGRESAR](./README.md)
+[← Patrones agénticos](./README.md)

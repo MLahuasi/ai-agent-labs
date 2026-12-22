@@ -4,7 +4,7 @@ Una llamada simple envía una solicitud a un modelo y recibe una respuesta sin c
 
 ## 🧪 Ejemplo
 
-En [`custom-llm-agent`, Simple Call](https://github.com/MLahuasi/custom-llm-agent/blob/main/src/application/use-cases/simple-call/README.md) permite seleccionar un proveedor y modelo, valida la entrada con Guardrails y realiza una llamada. El ejemplo no usa prompt de sistema especializado, streaming, historial ni tools.
+El caso [Simple Call de `custom-llm-agent`](https://github.com/MLahuasi/custom-llm-agent/blob/main/src/application/use-cases/simple-call/README.md) permite seleccionar un proveedor y modelo, valida la entrada con Guardrails y realiza una llamada. El ejemplo no usa prompt de sistema especializado, streaming, historial ni tools.
 
 Ese flujo es una instancia concreta. Otras aplicaciones pueden agregar prompts, contexto, streaming o políticas según sus necesidades.
 

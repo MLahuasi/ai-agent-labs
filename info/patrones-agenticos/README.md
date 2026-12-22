@@ -1,15 +1,15 @@
-# 🕸️ Patrones Agénticos
+# 🕸️ Patrones agénticos
 
-Qué es un agente de IA, cuáles son sus componentes principales y cómo se relacionan los modelos, las instrucciones, las herramientas, el estado y el ciclo de ejecución.
+Un patrón agéntico describe una estructura de coordinación reutilizable para resolver una clase de tareas. Es una guía de diseño, no una implementación completa ni una garantía de calidad.
 
-También se introducen patrones agénticos como encadenamiento, enrutamiento, paralelización, orquestación y evaluación de resultados.
+- [Arquitectura agéntica](./arquitectura-agentica.md): distinguir flujos predefinidos de ciclos con decisiones del modelo.
+- [Patrones de diseño agéntico](./agentic-patterns.md): encadenamiento, routing, paralelización y ciclos de evaluación.
+- [Recursos y herramientas](./ia-agentes-recursos.md): separar contexto de operaciones ejecutables.
+- [Mapa de marcos y protocolos](./frameworks-IA-agentica.md): referencias complementarias, no clasificación oficial.
 
-## 🔀 [Abstracción y orquestación de LLMs](../orquestacion/README.md)
+El [recorrido de orquestación](../orquestacion/README.md) enlaza sus ejemplos concretos. El resto de esta sección es material conceptual; no lo atribuyas como funcionalidad a `custom-llm-agent`.
 
-Cómo integrar, comparar y seleccionar distintos modelos de lenguaje dentro de una aplicación.
+## 🧭 Navegación
 
-Se estudian conceptos como proveedores, modelos, abstracciones comunes, selección dinámica y criterios para elegir el LLM más adecuado según el caso de uso.
-
----
-
-[REGRESAR](../../README.md)
+- [← Recorrido de documentación](../README.md)
+- [Orquestación de LLMs](../orquestacion/README.md)
