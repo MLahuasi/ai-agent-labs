@@ -8,3 +8,9 @@ codex/
 !doc/codex/**
 __pycache__/
 rag.rar
+.agents
+opencode.json
+.opencode
+skills-lock.json
+specs
+AGENTS.md
