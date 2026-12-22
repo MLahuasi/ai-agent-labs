@@ -54,7 +54,6 @@ Los temas incluyen:
 Repositorio relacionado:
 
 - [opencode-info](https://github.com/MLahuasi/opencode-info) — Notas, conceptos y laboratorios prácticos sobre OpenCode y desarrollo de software asistido por IA.
-
 <!--
 
 ---
